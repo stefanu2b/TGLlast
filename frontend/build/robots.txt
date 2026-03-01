@@ -1,0 +1,14 @@
+# robots.txt for The Good Lead
+# https://thegoodlead.us
+
+User-agent: *
+Allow: /
+
+# Disallow admin pages
+Disallow: /admin/
+
+# Sitemap location
+Sitemap: https://thegoodlead.us/sitemap.xml
+
+# Crawl-delay (optional, be nice to crawlers)
+Crawl-delay: 1

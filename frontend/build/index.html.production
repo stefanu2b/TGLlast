@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/favicon.ico" />
+    
+    <!-- Primary Meta Tags -->
+    <meta name="description" content="The Good Lead - Digital Agency in Westchester County NY. Expert web design, SEO, social media management, branding, and custom software development." />
+    <meta name="keywords" content="web design, SEO, digital marketing, Westchester County, NY, social media, branding, custom software, contractors, restaurants, lawyers, medical" />
+    <meta name="author" content="The Good Lead" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="The Good Lead" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="The Good Lead | Digital Agency in Westchester County NY" />
+    <meta property="og:description" content="Premier digital agency in Westchester County NY. Expert web design, SEO, social media, branding & custom software solutions." />
+    <meta property="og:url" content="https://thegoodlead.us/" />
+    <meta property="og:image" content="https://thegoodlead.us/og-image.jpg" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@thegoodlead" />
+    <meta name="twitter:title" content="The Good Lead | Digital Agency in Westchester County NY" />
+    <meta name="twitter:description" content="Premier digital agency in Westchester County NY. Expert web design, SEO, social media, branding & custom software solutions." />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://thegoodlead.us" />
+    
+    <!-- Preconnect to external domains for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    
+    <!-- DNS Prefetch for external resources -->
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+    
+    <!-- Google Tag Manager (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17920520737"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'AW-17920520737');
+    </script>
+    
+    <!-- Structured Data / JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "The Good Lead",
+        "description": "Digital Agency specializing in web design, SEO, social media management, branding, and custom software development in Westchester County, NY.",
+        "url": "https://thegoodlead.us",
+        "telephone": "+1-917-709-0781",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Westchester County",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "41.1220",
+            "longitude": "-73.7949"
+        },
+        "areaServed": [
+            "Westchester County",
+            "White Plains",
+            "Scarsdale",
+            "Yonkers",
+            "New Rochelle",
+            "Mount Vernon"
+        ],
+        "serviceType": [
+            "Web Design",
+            "SEO",
+            "Social Media Management",
+            "Branding",
+            "Email Marketing",
+            "Custom Software Development"
+        ],
+        "priceRange": "$$",
+        "openingHours": "Mo-Fr 09:00-18:00",
+        "sameAs": [
+            "https://twitter.com/thegoodlead",
+            "https://www.linkedin.com/company/thegoodlead"
+        ]
+    }
+    </script>
+    
+    <title>The Good Lead | Digital Agency in Westchester County NY</title>
+</head>
+<body>
+    <noscript>
+        <div style="padding: 20px; text-align: center; font-family: Arial, sans-serif;">
+            <h1>The Good Lead - Digital Agency in Westchester County NY</h1>
+            <p>Expert web design, SEO, social media management, branding, and custom software development.</p>
+            <p>Please enable JavaScript to view the full website, or contact us at:</p>
+            <p>Phone: <a href="tel:+19177090781">(917) 709-0781</a></p>
+            <p>Visit our services:</p>
+            <ul>
+                <li><a href="/website-in-westchester-county-ny">Web Design</a></li>
+                <li><a href="/search-engine-optimization-seo-in-westchester-county-ny">SEO</a></li>
+                <li><a href="/social-media-manager-in-westchester-county-ny">Social Media</a></li>
+                <li><a href="/logo-design-and-branding-in-westchester-county-ny">Branding</a></li>
+                <li><a href="/email-marketing-in-westchester-county-ny">Email Marketing</a></li>
+                <li><a href="/custom-software-development-in-westchester-county-ny">Custom Software</a></li>
+            </ul>
+        </div>
+    </noscript>
+    <div id="root"></div>
+</body>
+</html>
